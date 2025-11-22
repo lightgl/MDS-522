@@ -1,1 +1,2 @@
-# MDS-522
+# learning-about-version-control
+Author: Zhihao Xie
